@@ -8,13 +8,12 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-refined--code--art-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https:refined-code-art.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-refined--code--art-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://refined-code-art.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vinayak--kharade-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinayak-kharade)
 [![Email](https://img.shields.io/badge/Email-kharadevinayak03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kharadevinayak03@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=VinayakKharade03&label=Profile%20Views&color=0e75b6&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/VinayakKharade03?style=flat-square&color=2c5364)
-
 </div>
 
 ---
